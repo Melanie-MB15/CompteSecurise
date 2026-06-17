@@ -1,17 +1,55 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/bootstrap.css">
+
     <link rel="stylesheet" href="css/style.css">
-    <script src="https://kit.fontawesome.com/bb9dffcca5.js" crossorigin="anonymous"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap" rel="stylesheet">
     <title>Création de compte sécurisé</title>
 </head>
-<body>
-    
 
-    <script src="js/bootstrap.bundle.js"></script>
+<body>
+
+    <main>
+        <h1>Création de compte sécurisé</h1>
+
+        <form>
+            <label for="nom">Nom complet*</label>
+            <input type="text" id="nom" placeholder="Votre nom complet..." class="champ" autocomplete="off">
+            <span class="erreur">Champ vide</span>
+
+            <label for="email">Email* :</label>
+            <input type="text" id="email" placeholder="Votre email..." class="champ" autocomplete="off">
+            <span class="erreur">Champ vide</span>
+
+            <label for="mdp">Mot de passe* :</label>
+            <input type="password" id="mdp" placeholder="Votre mot de passe..." class="champ" autocomplete="off">
+            <span class="erreur">Champ vide</span>
+
+            <label for="code">Code de sécurité* :</label>
+            <input type="text" id="code" placeholder="Votre code de sécurité" class="champ" autocomplete="off">
+            <span class="erreur">Champ vide</span>
+            <span id="formatCode">Format requis : 3 lettres - 3 chiffres - 3 lettres (ex: ABC-123-XYZ)</span>
+
+
+            <div id="condition">
+                <input type="checkbox" id="box">
+                <label for="box">J'accepte les conditions d'utilisation*</label>
+            </div>
+            <span class="erreur"></span>
+
+            <input type="submit" id="envoyer" value="Créer mon compte">
+        </form>
+    </main>
+
+
+    <script src="js/jquery-3.7.1.min.js"></script>
     <script src="js/script.js"></script>
 </body>
+
 </html>
